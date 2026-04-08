@@ -1,2 +1,2 @@
 # demo
-este projeto é uma deminstração de como utilizar o Git e o Github
+este projeto é uma demonstração de como utilizar o Git e o Github
